@@ -1,0 +1,12 @@
+{
+  "name": "settle-the-doubt",
+  "description": "A skill for marketing a site by answering what buyers are unsure about.",
+  "owner": { "name": "Adam Marshall", "url": "https://github.com/amars2005" },
+  "plugins": [
+    {
+      "name": "settle-the-doubt",
+      "source": "./",
+      "description": "Review or rewrite a product page by finding what buyers are unsure about and answering it with evidence they can see or check."
+    }
+  ]
+}
