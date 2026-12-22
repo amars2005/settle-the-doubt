@@ -21,7 +21,7 @@ Install the "Settle the doubt" skill from https://github.com/amars2005/settle-th
 
 The whole skill is one file: https://raw.githubusercontent.com/amars2005/settle-the-doubt/main/skills/settle-the-doubt/SKILL.md
 
-Read it first and tell me briefly what it does. Then save it unchanged as settle-the-doubt/SKILL.md in the folder you load skills from. If you don't support skills, just follow the file's instructions in this conversation. When you're ready, ask me which page to review.
+Read it first and tell me briefly what it does. Then download the raw file, without retyping it, to settle-the-doubt/SKILL.md in your personal skills folder, replacing any older copy. Tell me if I need to restart you to use it. If you don't support skills, just follow the file's instructions in this conversation. When you're ready, ask me which page to review.
 ```
 
 ### Claude Code plugin
