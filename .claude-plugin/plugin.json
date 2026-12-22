@@ -3,5 +3,6 @@
   "description": "Review or rewrite a product page by finding what buyers are unsure about and answering it with evidence they can see or check.",
   "author": { "name": "Adam Marshall", "url": "https://github.com/amars2005" },
   "repository": "https://github.com/amars2005/settle-the-doubt",
+  "license": "MIT",
   "keywords": ["marketing", "landing-page", "copywriting", "conversion"]
 }

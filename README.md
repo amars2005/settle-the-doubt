@@ -38,3 +38,7 @@ Ask something like "review my landing page" and give it a link or a file.
 ## How far to trust it
 
 The skill draws on published research about how people buy, and lists the limits of that research at the end of the file. It can't promise more sales. Check its suggestions against what your own customers tell you.
+
+## Licence
+
+[MIT](LICENSE)
